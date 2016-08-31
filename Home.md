@@ -1,7 +1,9 @@
 # JPF Inspector Home Page
 **JPF Inspector** is a debugging tool for *Java Pathfinder*. You may attach the JPF Inspector to a program run using the Java Pathfinder virtual machine to debug it and step through it. It supports breakpoints and single-step execution (forward and backward) at different levels of granularity, and it allows the user to examine and modify program state (threads, call stacks, and heap objects). Unlike with standard debuggers (GDB), it is also possible to control thread scheduling explicitly.
 
-**[Java Pathfinder (JPF)](http://babelfish.arc.nasa.gov/trac/jpf/)** is a framework for formal checking of Java programs. Its core consists of a virtual machine for Java bytecode, running itself on Java; this allows JPF to instrument the code and provide its own functionality for critical instructions. JPF is very extensible and many modules exist for various kinds of verification such as symbolic execution. JPF Inspector is one such JPF modul that focuses on debugging capability.
+**[Java Pathfinder (JPF)](http://babelfish.arc.nasa.gov/trac/jpf/)** is a framework for formal checking of Java programs. Its core consists of a virtual machine for Java bytecode, running itself on Java; this allows JPF to instrument the code and provide its own functionality for critical instructions. JPF is very extensible and many modules exist for various kinds of verification such as symbolic execution. JPF Inspector is one such JPF module that focuses on debugging capability.
+
+To start, you might want to read the [User Guide](User-Guide) or the [Tutorial](Tutorial).
 
 ## Table of Contents
 
@@ -42,13 +44,8 @@
   * [Hierarchies](Hierarchies)
   * [Javadoc Class Documentation](Javadoc)
 
-## Contact information
+## Contributors
 
+  * Primary maintainer: Petr Hudeček, <petrhudecek2010@gmail.com>
   * Original author: Pavel Jančík, pavel.jancik at d3s.mff.cuni.cz
   * Project mentor: Pavel Parízek, parizek at d3s.mff.cuni.cz
-  * 2016 update author: Petr Hudeček, <petrhudecek2010@gmail.com>
-
-
-## Other repositories
-
-The code for the JPF Inspector, as it was at the end of 2011, is available at the Mercurial repository at [http://babelfish.arc.nasa.gov/hg/jpf/jpf-inspector](http://babelfish.arc.nasa.gov/hg/jpf/jpf-inspector). However, over the summer of 2016, this GitHub repository (`Soothsilver/gsoc-inspector`) is the primary repistory for the project.
