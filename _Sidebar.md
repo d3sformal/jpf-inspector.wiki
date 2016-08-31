@@ -1,5 +1,6 @@
 * *User Documentation*
   * **[User Guide](User-Guide)**
+    * [Download](Where-are-repositories)
     * [Legacy User Guide](Legacy-User-Guide)
     * [Tutorial: Debugging an example application](Tutorial)
     * [How-to: Add the Inspector to your application](User Guide#launching-jpf-inspector)
