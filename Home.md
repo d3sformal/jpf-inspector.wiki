@@ -9,6 +9,7 @@ To start, you might want to read the [User Guide](User-Guide) or the [Tutorial](
 
 * *User Documentation*
   * **[User Guide](User-Guide)**
+    * [Download locations](Where-are-repositories)
     * [Legacy User Guide](Legacy-User-Guide) (an older version of the guide)
     * [Tutorial: Debugging an example application](Tutorial)
     * [How-to: Add the Inspector to your application](User Guide#launching-jpf-inspector)
